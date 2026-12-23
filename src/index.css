@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #050f0c;
+    color: #fbf7ef;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    min-height: 100dvh;
+    background:
+      radial-gradient(circle at 50% 0%, rgba(28, 72, 56, 0.45) 0%, transparent 55%),
+      radial-gradient(circle at 18% 82%, rgba(143, 29, 50, 0.22) 0%, transparent 45%),
+      radial-gradient(circle at 85% 75%, rgba(232, 200, 130, 0.12) 0%, transparent 45%),
+      linear-gradient(180deg, #06130f 0%, #091d17 48%, #050f0c 100%);
+  }
+}
+
+/* Elegant Gold Shimmer Text */
+.gold-shimmer {
+  background: linear-gradient(
+    115deg,
+    #d4ae5e 0%,
+    #fdf4dc 28%,
+    #e8c882 52%,
+    #fff4cf 74%,
+    #c69f4f 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 6.5s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0%,
+  100% {
+    background-position: 0% center;
+  }
+  50% {
+    background-position: 100% center;
+  }
+}
+
+/* Frosted velvet glass panels */
+.glass-pine {
+  background: linear-gradient(145deg, rgba(14, 38, 30, 0.72), rgba(7, 20, 16, 0.82));
+  border: 1px solid rgba(232, 200, 130, 0.2);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-wine {
+  background: linear-gradient(145deg, rgba(110, 20, 35, 0.78), rgba(66, 12, 22, 0.86));
+  border: 1px solid rgba(232, 200, 130, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(5, 15, 12, 0.9);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(232, 200, 130, 0.3);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 200, 130, 0.55);
+}
+
+/* Animated music equalizer bars */
+@keyframes eqBar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+.eq-bar-1 {
+  animation: eqBar 0.9s ease-in-out infinite;
+}
+.eq-bar-2 {
+  animation: eqBar 0.7s ease-in-out 0.2s infinite;
+}
+.eq-bar-3 {
+  animation: eqBar 1.05s ease-in-out 0.35s infinite;
+}
+
+/* Candle flame flicker */
+@keyframes flameFlicker {
+  0%,
+  100% {
+    transform: translateX(-50%) scale(1, 1) rotate(-1deg);
+    opacity: 0.96;
+  }
+  25% {
+    transform: translateX(-50%) scale(0.92, 1.08) rotate(1.5deg);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(-50%) scale(1.04, 0.95) rotate(-0.5deg);
+    opacity: 0.92;
+  }
+  75% {
+    transform: translateX(-50%) scale(0.96, 1.05) rotate(2deg);
+    opacity: 0.98;
+  }
+}
+.candle-flame {
+  animation: flameFlicker 1.4s ease-in-out infinite;
+}
+
+/* Fairy light twinkle */
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.28;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.22);
+  }
+}
+.twinkle-dot {
+  animation: twinkle var(--twinkle-dur, 2.4s) ease-in-out var(--twinkle-delay, 0s) infinite;
+}
+
+/* Range input styling */
+input[type='range'].gold-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(232, 200, 130, 0.25);
+  outline: none;
+}
+input[type='range'].gold-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #f4dda0;
+  border: 2px solid #6e1423;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(232, 200, 130, 0.55);
+}
+input[type='range'].gold-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #f4dda0;
+  border: 2px solid #6e1423;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(232, 200, 130, 0.55);
+}
+
+/* Admin input style */
+.admin-input {
+  @apply w-full rounded-xl border border-champagne-300/20 bg-pine-950/75 px-3.5 py-2.5 text-sm text-snow-100 placeholder-snow-300/40 outline-none transition focus:border-champagne-300/60 focus:ring-2 focus:ring-champagne-300/15;
+}
+.admin-label {
+  @apply mb-1.5 block text-xs font-semibold uppercase tracking-[0.14em] text-champagne-200/85;
+}
+.btn-gold {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-champagne-400 via-champagne-200 to-champagne-400 px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.18em] text-pine-950 shadow-gold transition hover:scale-[1.02] hover:brightness-105 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+}
+.btn-wine {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-champagne-300/35 bg-gradient-to-r from-wine-800 via-wine-700 to-wine-800 px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.18em] text-snow-50 shadow-wine transition hover:scale-[1.02] hover:border-champagne-200/60 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+}
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-champagne-300/25 bg-pine-900/50 px-4 py-2 text-xs font-medium tracking-wider text-champagne-100 transition hover:border-champagne-300/55 hover:bg-pine-800/70 disabled:cursor-not-allowed disabled:opacity-45;
+}

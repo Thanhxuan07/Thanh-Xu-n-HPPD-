@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+server/data/store.json
+server/data/.session_secret
+server/data/*.tmp
+server/data/*.bak-*
+server/uploads/photo-*
+server/uploads/tree-2d-*
+server/uploads/tree-3d-*
+server/uploads/music-*
+*.log
+.DS_Store
