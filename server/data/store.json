@@ -1,0 +1,581 @@
+{
+  "auth": {
+    "passwordHash": "d6f10597924d8ca311405895d6cf9e71:88feb718d6d78542c0141a5907953f02d61fbc2b9cf44b71c757edec5686b1c050011f51a649f41eede9ee41277cded8084d4c878b3577cf799fe4cf615ea9d6",
+    "passwordVersion": "efbac128659e",
+    "updatedAt": "2026-12-23T13:57:43.061Z"
+  },
+  "draft": {
+    "siteTitle": "Happy Birthday &  Merry Christmas  ( A Special Gift)",
+    "recipientName": "Công chúa",
+    "senderName": "Gái xinh",
+    "hero": {
+      "titleLine1": "HAPPY BIRTHDAY",
+      "titleLine2": "&MERRY CHRISTMAS",
+      "subtitle": "A little surprise, made just for you.",
+      "buttonText": "OPEN YOUR SURPRISE"
+    },
+    "photoHeart": {
+      "title": "EVERY PICTURE TELLS A STORY",
+      "subtitle": "A thousand little moments, one beautiful heart.",
+      "photos": [
+        {
+          "id": "photo-1798035829052-b72eaf29",
+          "url": "/uploads/photo-1798035827664-cfde89fe18a7.jpg",
+          "filename": "photo-1798035827664-cfde89fe18a7.jpg",
+          "title": "1798035489895_857387046227389996_2994395487246672964_9722baf31d4951c120f966d8a06ee1cf",
+          "caption": "",
+          "order": 0,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-33613566",
+          "url": "/uploads/photo-1798035827765-c91891db552c.jpg",
+          "filename": "photo-1798035827765-c91891db552c.jpg",
+          "title": "1798035489924_857387046227389996_2994395487246672964_339255739e15877c150483729a8095a3",
+          "caption": "",
+          "order": 1,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-a5b052ee",
+          "url": "/uploads/photo-1798035827863-0c57ea9ad349.jpg",
+          "filename": "photo-1798035827863-0c57ea9ad349.jpg",
+          "title": "1798035489940_857387046227389996_2994395487246672964_2334d89ae97e8967c3b172059209b68b",
+          "caption": "",
+          "order": 2,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-d7d13c72",
+          "url": "/uploads/photo-1798035828019-59215184aecb.jpg",
+          "filename": "photo-1798035828019-59215184aecb.jpg",
+          "title": "1798035489990_857387046227389996_2994395487246672964_f80d89aa46b595faacc88db806430b1a",
+          "caption": "",
+          "order": 3,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-debf9821",
+          "url": "/uploads/photo-1798035828075-e16b779d19bf.jpg",
+          "filename": "photo-1798035828075-e16b779d19bf.jpg",
+          "title": "1798035490000_857387046227389996_2994395487246672964_063e76535e2b8918f543b227b4bfefd3",
+          "caption": "",
+          "order": 4,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-993ec77d",
+          "url": "/uploads/photo-1798035828721-55e212302b9f.jpg",
+          "filename": "photo-1798035828721-55e212302b9f.jpg",
+          "title": "1798035490008_857387046227389996_2994395487246672964_d8f8cc1293307f3a9dc1f52224a64a78",
+          "caption": "",
+          "order": 5,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-51669eb2",
+          "url": "/uploads/photo-1798035828880-0a180c4920d4.jpg",
+          "filename": "photo-1798035828880-0a180c4920d4.jpg",
+          "title": "1798035490017_857387046227389996_2994395487246672964_c2cbd9df855c19e5a8199b4b3d4a2cce",
+          "caption": "",
+          "order": 6,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-80462edd",
+          "url": "/uploads/photo-1798035828936-4db084d0f38b.jpg",
+          "filename": "photo-1798035828936-4db084d0f38b.jpg",
+          "title": "1798035490025_857387046227389996_2994395487246672964_d24bdf13ff464707547ce65573a33e9c",
+          "caption": "",
+          "order": 7,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-a72f7a22",
+          "url": "/uploads/photo-1798035828992-d038ede11544.jpg",
+          "filename": "photo-1798035828992-d038ede11544.jpg",
+          "title": "1798035490034_857387046227389996_2994395487246672964_5b2aa2c3241d93314add06917cac33d1",
+          "caption": "",
+          "order": 8,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798039491244-8ddcdf96",
+          "url": "/uploads/photo-1798039484813-670442680639.jpg",
+          "filename": "photo-1798039484813-670442680639.jpg",
+          "title": "1798039202877_857387046227389996_2994395487246672964_5b5fdf3d96edf53134f20c23f4633c54",
+          "caption": "",
+          "order": 9,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-c5e45950",
+          "url": "/uploads/photo-1798039485443-ecb74f633ad9.jpg",
+          "filename": "photo-1798039485443-ecb74f633ad9.jpg",
+          "title": "1798039202914_857387046227389996_2994395487246672964_dc46c0a726bcd0dbab943349e13df2f1",
+          "caption": "",
+          "order": 10,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-d513ab5b",
+          "url": "/uploads/photo-1798039485648-392af55ac94e.jpg",
+          "filename": "photo-1798039485648-392af55ac94e.jpg",
+          "title": "1798039202935_857387046227389996_2994395487246672964_1b8313135163cfcda5fa7137d6e2cc04",
+          "caption": "",
+          "order": 11,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-11964590",
+          "url": "/uploads/photo-1798039485915-08f3e2281556.jpg",
+          "filename": "photo-1798039485915-08f3e2281556.jpg",
+          "title": "1798039202951_857387046227389996_2994395487246672964_401e76953d422134a44c7ac64b199bb9",
+          "caption": "",
+          "order": 12,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-b60a62bb",
+          "url": "/uploads/photo-1798039489108-db322d0263dc.jpg",
+          "filename": "photo-1798039489108-db322d0263dc.jpg",
+          "title": "1798039202964_857387046227389996_2994395487246672964_bcb701312c089134ef8df52e45dc4ccc",
+          "caption": "",
+          "order": 13,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-64da68ad",
+          "url": "/uploads/photo-1798039490231-a03aca06f248.jpg",
+          "filename": "photo-1798039490231-a03aca06f248.jpg",
+          "title": "1798039202977_857387046227389996_2994395487246672964_dffcaf7a24f6da5b12e773f3409a352a",
+          "caption": "",
+          "order": 14,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-ea22c566",
+          "url": "/uploads/photo-1798039490583-f521ec4d2897.jpg",
+          "filename": "photo-1798039490583-f521ec4d2897.jpg",
+          "title": "1798039397140_857387046227389996_2994395487246672964_6f7fbbe0ffea992bde3cd2634a810f8a",
+          "caption": "",
+          "order": 15,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-fb046bec",
+          "url": "/uploads/photo-1798039490804-e84dbedc218c.jpg",
+          "filename": "photo-1798039490804-e84dbedc218c.jpg",
+          "title": "1798039397171_857387046227389996_2994395487246672964_c002ed43fa4f7c8e125f84bb232d9bec",
+          "caption": "",
+          "order": 16,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039670171-4f8fcec1",
+          "url": "/uploads/photo-1798039668393-70c3ec8866fa.jpg",
+          "filename": "photo-1798039668393-70c3ec8866fa.jpg",
+          "title": "1798039631388_857387046227389996_2994395487246672964_58ee16b89533371286cc1d8ee88456d1",
+          "caption": "",
+          "order": 17,
+          "uploadedAt": "2026-12-23T15:27:50.171Z"
+        },
+        {
+          "id": "photo-1798039670171-f78a99e0",
+          "url": "/uploads/photo-1798039668394-8eff67eaf153.jpg",
+          "filename": "photo-1798039668394-8eff67eaf153.jpg",
+          "title": "1798039631408_857387046227389996_2994395487246672964_ac8bdda4c891e36f22b212664cb546aa",
+          "caption": "",
+          "order": 18,
+          "uploadedAt": "2026-12-23T15:27:50.171Z"
+        },
+        {
+          "id": "photo-1798039670171-0b7762ec",
+          "url": "/uploads/photo-1798039669034-46f3d97cd1b2.jpg",
+          "filename": "photo-1798039669034-46f3d97cd1b2.jpg",
+          "title": "1798039631424_857387046227389996_2994395487246672964_1307dbf155cad00b4d1621c02474cb19",
+          "caption": "",
+          "order": 19,
+          "uploadedAt": "2026-12-23T15:27:50.171Z"
+        }
+      ]
+    },
+    "tree": {
+      "title": "LET THE MAGIC OF CHRISTMAS BEGIN",
+      "mode": "2d",
+      "imageUrl": "/uploads/tree-2d-1798044622468-9a27fa61d5dd.png",
+      "imageName": "2f0091be-be7a-4303-9dce-36af9e7bb805.png",
+      "modelUrl": null,
+      "modelName": null,
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "glowIntensity": 0.75,
+      "autoRotate3d": true,
+      "decorations": {
+        "snow": true,
+        "lights": true,
+        "star": true,
+        "ornaments": true,
+        "gifts": true,
+        "glow": true,
+        "sparkles": true
+      },
+      "giftBoxes": [
+        {
+          "id": "gift-1",
+          "label": "Món quà nhỏ #1",
+          "title": "Lời chúc bình an",
+          "message": "Chúc bé luôn giữ được sự bình yên trong tim, dù ngoài kia có bận rộn hay gió mùa se lạnh đến đâu.",
+          "color": "#8f1d32",
+          "ribbonColor": "#e8c882"
+        },
+        {
+          "id": "gift-2",
+          "label": "Món quà nhỏ #2",
+          "title": "Một điều bất ngờ ấm áp",
+          "message": "Cảm ơn vì những tiếng cười, những câu chuyện nhẹ nhàng và nguồn năng lượng tuyệt vời bé mang đến.",
+          "color": "#1b4739",
+          "ribbonColor": "#f4dda0"
+        },
+        {
+          "id": "gift-3",
+          "label": "Món quà nhỏ #3",
+          "title": "Tuổi mới rực rỡ",
+          "message": "Mong rằng những ước nguyện Loan thầm giữ trong đêm Giáng sinh và sinh nhật này đều sớm trở thành hiện thực.",
+          "color": "#6e1423",
+          "ribbonColor": "#f7e5b5"
+        },
+        {
+          "id": "gift-4",
+          "label": "Món quà nhỏ #4",
+          "title": "Kỷ niệm đáng trân trọng",
+          "message": "Chặng đường phía trước sẽ còn thật nhiều mùa đông ấm áp và những khung hình hạnh phúc hơn nữa đang chờ bé.",
+          "color": "#b88f3d",
+          "ribbonColor": "#6e1423"
+        }
+      ]
+    },
+    "music": {
+      "activeTrackId": "track-1798041328074-2fc512e4",
+      "tracks": [
+        {
+          "id": "track-1798041328074-2fc512e4",
+          "url": "/uploads/music-1798041327866-a07bc06653aa.mp3",
+          "filename": "music-1798041327866-a07bc06653aa.mp3",
+          "name": "nhạc (mp3cut.net)",
+          "originalName": "nhạc (mp3cut.net).mp3",
+          "size": 482462,
+          "uploadedAt": "2026-12-23T15:55:28.074Z"
+        }
+      ],
+      "defaultVolume": 1,
+      "startTime": 0
+    },
+    "birthday": {
+      "titleTemplate": "HAPPY BIRTHDAY,  Bich Loan!",
+      "message": "Chúc Loan tuổi mới vạn sự hanh thông, mọi điều như ý. Chúc cho những kỳ thi sắp tới đều thuận buồm xuôi gió, đề vừa đọc đã thấy quen, kiến thức vừa học đều xuất hiện đúng lúc, đặt bút xuống là làm đâu chắc đó. Mong mọi nỗ lực của bé đều được đền đáp bằng những kết quả thật xứng đáng.\n\nChúc bé ngày càng xinh đẹp, nhan sắc tựa hoa xuân, khí chất tựa ánh trăng, đi đến đâu cũng khiến người ta phải ngoái nhìn. Mong bé luôn gặp được những duyên lành, những người tử tế, những mối quan hệ chân thành và những điều dịu dàng.\n\nĐặc biệt, chúc bé tài lộc dồi dào, tiền bạc rủng rỉnh, làm đâu thắng đó. Tích vàng dần đi đám cưới t nhé,  hết tháng 12 này t thi xong là về lấy chồng luôn r đây😂\n\nTuổi mới thật rực rỡ, hạnh phúc và đáng nhớ nhé. \nMay all your wishes come true!",
+      "textColor": "#fbf7ef",
+      "accentColor": "#e8c882",
+      "showCake": true
+    },
+    "ending": {
+      "title": "WITH LOVE, JUST FOR YOU.",
+      "line1": "Christmas is magical, but having you in this world makes this day even more special.",
+      "line2": "Once again, Happy Birthday &  Merry Christmas!",
+      "replayText": "REPLAY OUR LITTLE STORY"
+    },
+    "publicUrl": "",
+    "qrCardTitle": "SCAN ME FOR A LITTLE SURPRISE.",
+    "isPublished": true,
+    "updatedAt": "2026-12-23T16:50:49.996Z",
+    "publishedAt": "2026-12-23T13:56:40.765Z"
+  },
+  "published": {
+    "siteTitle": "Happy Birthday &  Merry Christmas  ( A Special Gift)",
+    "recipientName": "Công chúa",
+    "senderName": "Gái xinh",
+    "hero": {
+      "titleLine1": "HAPPY BIRTHDAY",
+      "titleLine2": "&MERRY CHRISTMAS",
+      "subtitle": "A little surprise, made just for you.",
+      "buttonText": "OPEN YOUR SURPRISE"
+    },
+    "photoHeart": {
+      "title": "EVERY PICTURE TELLS A STORY",
+      "subtitle": "A thousand little moments, one beautiful heart.",
+      "photos": [
+        {
+          "id": "photo-1798035829052-b72eaf29",
+          "url": "/uploads/photo-1798035827664-cfde89fe18a7.jpg",
+          "filename": "photo-1798035827664-cfde89fe18a7.jpg",
+          "title": "1798035489895_857387046227389996_2994395487246672964_9722baf31d4951c120f966d8a06ee1cf",
+          "caption": "",
+          "order": 0,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-33613566",
+          "url": "/uploads/photo-1798035827765-c91891db552c.jpg",
+          "filename": "photo-1798035827765-c91891db552c.jpg",
+          "title": "1798035489924_857387046227389996_2994395487246672964_339255739e15877c150483729a8095a3",
+          "caption": "",
+          "order": 1,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-a5b052ee",
+          "url": "/uploads/photo-1798035827863-0c57ea9ad349.jpg",
+          "filename": "photo-1798035827863-0c57ea9ad349.jpg",
+          "title": "1798035489940_857387046227389996_2994395487246672964_2334d89ae97e8967c3b172059209b68b",
+          "caption": "",
+          "order": 2,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-d7d13c72",
+          "url": "/uploads/photo-1798035828019-59215184aecb.jpg",
+          "filename": "photo-1798035828019-59215184aecb.jpg",
+          "title": "1798035489990_857387046227389996_2994395487246672964_f80d89aa46b595faacc88db806430b1a",
+          "caption": "",
+          "order": 3,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-debf9821",
+          "url": "/uploads/photo-1798035828075-e16b779d19bf.jpg",
+          "filename": "photo-1798035828075-e16b779d19bf.jpg",
+          "title": "1798035490000_857387046227389996_2994395487246672964_063e76535e2b8918f543b227b4bfefd3",
+          "caption": "",
+          "order": 4,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-993ec77d",
+          "url": "/uploads/photo-1798035828721-55e212302b9f.jpg",
+          "filename": "photo-1798035828721-55e212302b9f.jpg",
+          "title": "1798035490008_857387046227389996_2994395487246672964_d8f8cc1293307f3a9dc1f52224a64a78",
+          "caption": "",
+          "order": 5,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-51669eb2",
+          "url": "/uploads/photo-1798035828880-0a180c4920d4.jpg",
+          "filename": "photo-1798035828880-0a180c4920d4.jpg",
+          "title": "1798035490017_857387046227389996_2994395487246672964_c2cbd9df855c19e5a8199b4b3d4a2cce",
+          "caption": "",
+          "order": 6,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-80462edd",
+          "url": "/uploads/photo-1798035828936-4db084d0f38b.jpg",
+          "filename": "photo-1798035828936-4db084d0f38b.jpg",
+          "title": "1798035490025_857387046227389996_2994395487246672964_d24bdf13ff464707547ce65573a33e9c",
+          "caption": "",
+          "order": 7,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798035829052-a72f7a22",
+          "url": "/uploads/photo-1798035828992-d038ede11544.jpg",
+          "filename": "photo-1798035828992-d038ede11544.jpg",
+          "title": "1798035490034_857387046227389996_2994395487246672964_5b2aa2c3241d93314add06917cac33d1",
+          "caption": "",
+          "order": 8,
+          "uploadedAt": "2026-12-23T14:23:49.052Z"
+        },
+        {
+          "id": "photo-1798039491244-8ddcdf96",
+          "url": "/uploads/photo-1798039484813-670442680639.jpg",
+          "filename": "photo-1798039484813-670442680639.jpg",
+          "title": "1798039202877_857387046227389996_2994395487246672964_5b5fdf3d96edf53134f20c23f4633c54",
+          "caption": "",
+          "order": 9,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-c5e45950",
+          "url": "/uploads/photo-1798039485443-ecb74f633ad9.jpg",
+          "filename": "photo-1798039485443-ecb74f633ad9.jpg",
+          "title": "1798039202914_857387046227389996_2994395487246672964_dc46c0a726bcd0dbab943349e13df2f1",
+          "caption": "",
+          "order": 10,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-d513ab5b",
+          "url": "/uploads/photo-1798039485648-392af55ac94e.jpg",
+          "filename": "photo-1798039485648-392af55ac94e.jpg",
+          "title": "1798039202935_857387046227389996_2994395487246672964_1b8313135163cfcda5fa7137d6e2cc04",
+          "caption": "",
+          "order": 11,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-11964590",
+          "url": "/uploads/photo-1798039485915-08f3e2281556.jpg",
+          "filename": "photo-1798039485915-08f3e2281556.jpg",
+          "title": "1798039202951_857387046227389996_2994395487246672964_401e76953d422134a44c7ac64b199bb9",
+          "caption": "",
+          "order": 12,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-b60a62bb",
+          "url": "/uploads/photo-1798039489108-db322d0263dc.jpg",
+          "filename": "photo-1798039489108-db322d0263dc.jpg",
+          "title": "1798039202964_857387046227389996_2994395487246672964_bcb701312c089134ef8df52e45dc4ccc",
+          "caption": "",
+          "order": 13,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-64da68ad",
+          "url": "/uploads/photo-1798039490231-a03aca06f248.jpg",
+          "filename": "photo-1798039490231-a03aca06f248.jpg",
+          "title": "1798039202977_857387046227389996_2994395487246672964_dffcaf7a24f6da5b12e773f3409a352a",
+          "caption": "",
+          "order": 14,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-ea22c566",
+          "url": "/uploads/photo-1798039490583-f521ec4d2897.jpg",
+          "filename": "photo-1798039490583-f521ec4d2897.jpg",
+          "title": "1798039397140_857387046227389996_2994395487246672964_6f7fbbe0ffea992bde3cd2634a810f8a",
+          "caption": "",
+          "order": 15,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039491244-fb046bec",
+          "url": "/uploads/photo-1798039490804-e84dbedc218c.jpg",
+          "filename": "photo-1798039490804-e84dbedc218c.jpg",
+          "title": "1798039397171_857387046227389996_2994395487246672964_c002ed43fa4f7c8e125f84bb232d9bec",
+          "caption": "",
+          "order": 16,
+          "uploadedAt": "2026-12-23T15:24:51.244Z"
+        },
+        {
+          "id": "photo-1798039670171-4f8fcec1",
+          "url": "/uploads/photo-1798039668393-70c3ec8866fa.jpg",
+          "filename": "photo-1798039668393-70c3ec8866fa.jpg",
+          "title": "1798039631388_857387046227389996_2994395487246672964_58ee16b89533371286cc1d8ee88456d1",
+          "caption": "",
+          "order": 17,
+          "uploadedAt": "2026-12-23T15:27:50.171Z"
+        },
+        {
+          "id": "photo-1798039670171-f78a99e0",
+          "url": "/uploads/photo-1798039668394-8eff67eaf153.jpg",
+          "filename": "photo-1798039668394-8eff67eaf153.jpg",
+          "title": "1798039631408_857387046227389996_2994395487246672964_ac8bdda4c891e36f22b212664cb546aa",
+          "caption": "",
+          "order": 18,
+          "uploadedAt": "2026-12-23T15:27:50.171Z"
+        },
+        {
+          "id": "photo-1798039670171-0b7762ec",
+          "url": "/uploads/photo-1798039669034-46f3d97cd1b2.jpg",
+          "filename": "photo-1798039669034-46f3d97cd1b2.jpg",
+          "title": "1798039631424_857387046227389996_2994395487246672964_1307dbf155cad00b4d1621c02474cb19",
+          "caption": "",
+          "order": 19,
+          "uploadedAt": "2026-12-23T15:27:50.171Z"
+        }
+      ]
+    },
+    "tree": {
+      "title": "LET THE MAGIC OF CHRISTMAS BEGIN",
+      "mode": "2d",
+      "imageUrl": "/uploads/tree-2d-1798044622468-9a27fa61d5dd.png",
+      "imageName": "2f0091be-be7a-4303-9dce-36af9e7bb805.png",
+      "modelUrl": null,
+      "modelName": null,
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "glowIntensity": 0.75,
+      "autoRotate3d": true,
+      "decorations": {
+        "snow": true,
+        "lights": true,
+        "star": true,
+        "ornaments": true,
+        "gifts": true,
+        "glow": true,
+        "sparkles": true
+      },
+      "giftBoxes": [
+        {
+          "id": "gift-1",
+          "label": "Món quà nhỏ #1",
+          "title": "Lời chúc bình an",
+          "message": "Chúc bé luôn giữ được sự bình yên trong tim, dù ngoài kia có bận rộn hay gió mùa se lạnh đến đâu.",
+          "color": "#8f1d32",
+          "ribbonColor": "#e8c882"
+        },
+        {
+          "id": "gift-2",
+          "label": "Món quà nhỏ #2",
+          "title": "Một điều bất ngờ ấm áp",
+          "message": "Cảm ơn vì những tiếng cười, những câu chuyện nhẹ nhàng và nguồn năng lượng tuyệt vời bé mang đến.",
+          "color": "#1b4739",
+          "ribbonColor": "#f4dda0"
+        },
+        {
+          "id": "gift-3",
+          "label": "Món quà nhỏ #3",
+          "title": "Tuổi mới rực rỡ",
+          "message": "Mong rằng những ước nguyện Loan thầm giữ trong đêm Giáng sinh và sinh nhật này đều sớm trở thành hiện thực.",
+          "color": "#6e1423",
+          "ribbonColor": "#f7e5b5"
+        },
+        {
+          "id": "gift-4",
+          "label": "Món quà nhỏ #4",
+          "title": "Kỷ niệm đáng trân trọng",
+          "message": "Chặng đường phía trước sẽ còn thật nhiều mùa đông ấm áp và những khung hình hạnh phúc hơn nữa đang chờ bé.",
+          "color": "#b88f3d",
+          "ribbonColor": "#6e1423"
+        }
+      ]
+    },
+    "music": {
+      "activeTrackId": "track-1798041328074-2fc512e4",
+      "tracks": [
+        {
+          "id": "track-1798041328074-2fc512e4",
+          "url": "/uploads/music-1798041327866-a07bc06653aa.mp3",
+          "filename": "music-1798041327866-a07bc06653aa.mp3",
+          "name": "nhạc (mp3cut.net)",
+          "originalName": "nhạc (mp3cut.net).mp3",
+          "size": 482462,
+          "uploadedAt": "2026-12-23T15:55:28.074Z"
+        }
+      ],
+      "defaultVolume": 1,
+      "startTime": 0
+    },
+    "birthday": {
+      "titleTemplate": "HAPPY BIRTHDAY,  Bich Loan!",
+      "message": "Chúc Loan tuổi mới vạn sự hanh thông, mọi điều như ý. Chúc cho những kỳ thi sắp tới đều thuận buồm xuôi gió, đề vừa đọc đã thấy quen, kiến thức vừa học đều xuất hiện đúng lúc, đặt bút xuống là làm đâu chắc đó. Mong mọi nỗ lực của bé đều được đền đáp bằng những kết quả thật xứng đáng.\n\nChúc bé ngày càng xinh đẹp, nhan sắc tựa hoa xuân, khí chất tựa ánh trăng, đi đến đâu cũng khiến người ta phải ngoái nhìn. Mong bé luôn gặp được những duyên lành, những người tử tế, những mối quan hệ chân thành và những điều dịu dàng.\n\nĐặc biệt, chúc bé tài lộc dồi dào, tiền bạc rủng rỉnh, làm đâu thắng đó. Tích vàng dần đi đám cưới t nhé,  hết tháng 12 này t thi xong là về lấy chồng luôn r đây😂\n\nTuổi mới thật rực rỡ, hạnh phúc và đáng nhớ nhé. \nMay all your wishes come true!",
+      "textColor": "#fbf7ef",
+      "accentColor": "#e8c882",
+      "showCake": true
+    },
+    "ending": {
+      "title": "WITH LOVE, JUST FOR YOU.",
+      "line1": "Christmas is magical, but having you in this world makes this day even more special.",
+      "line2": "Once again, Happy Birthday &  Merry Christmas!",
+      "replayText": "REPLAY OUR LITTLE STORY"
+    },
+    "publicUrl": "",
+    "qrCardTitle": "SCAN ME FOR A LITTLE SURPRISE.",
+    "isPublished": true,
+    "updatedAt": "2026-12-23T16:50:22.477Z",
+    "publishedAt": "2026-12-23T16:50:22.488Z"
+  }
+}
